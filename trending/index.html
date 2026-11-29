@@ -17,6 +17,7 @@
 .pick p{margin:0 0 10px;color:var(--muted);font-size:15px}
 .pick .go{display:inline-block;background:var(--coral);color:#fff;font-weight:800;font-size:14px;border-radius:99px;padding:8px 16px}
 .tags{margin:0 0 8px}
+.tags span.deal{color:#fff;background:#c82d2d}
 .tags span{display:inline-block;font-size:12px;font-weight:800;color:var(--teal);background:#e7f1ef;border-radius:99px;padding:2px 10px;margin:0 4px 4px 0}
 .path{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center;margin:6px 0 4px}
 .path div{background:var(--paper);border:1px solid #eadfc9;border-radius:14px;padding:12px 6px;font-size:14px;font-weight:700;color:var(--teal)}
@@ -43,6 +44,7 @@
     <p>Six gifts people are searching for a lot more this season than last, three for grown-ups and three for kids.</p>
   </div>
   <p class="disclose">Trend notes come from Google's 2026 holiday search data as reported in news coverage. Each pick opens that product on Amazon (affiliate links). Prices were checked Nov 29 and change often.</p>
+  <p class="disclose deal-note"><b>Cyber Monday:</b> Amazon showed sale prices on the roller skates, creator kit and train set on Nov 29, with deals ending Nov 30. Check the price on Amazon before you buy.</p>
 
   <section id="adults">
     <p class="eyebrow">For grown-ups</p>
@@ -54,13 +56,13 @@
       <span class="go">See it on Amazon</span>
     </a>
     <a class="pick" id="roller-skates" href="https://www.amazon.com/dp/B09D7FZCJH/?tag=sutkostudio-20" target="_blank" rel="sponsored noopener">
-      <div class="tags"><span>Teens + adults</span><span>About $36</span></div>
+      <div class="tags"><span class="deal">Cyber Monday deal</span><span>Teens + adults</span><span>About $36</span></div>
       <h3>Retro quad roller skates</h3>
       <p>Quad skates are back for teens and adults. This pair is an Amazon's Choice pick, rated 4.8 stars by about 2,000 buyers. Add pads and a helmet for a full gift.</p>
       <span class="go">See it on Amazon</span>
     </a>
     <a class="pick" id="podcast-kit" href="https://www.amazon.com/dp/B0GWD4NN11/?tag=sutkostudio-20" target="_blank" rel="sponsored noopener">
-      <div class="tags"><span>Creators</span><span>About $28</span></div>
+      <div class="tags"><span class="deal">Cyber Monday deal</span><span>Creators</span><span>About $28</span></div>
       <h3>Creator kit: wireless mics, lights + tripod</h3>
       <p>For the one starting a podcast, TikTok or YouTube: two clip-on wireless mics, two lights and a tripod that turns into a selfie stick, in one box.</p>
       <span class="go">See it on Amazon</span>
@@ -71,7 +73,7 @@
     <p class="eyebrow">For kids</p>
     <h2>Kids</h2>
     <a class="pick" id="train-set" href="https://www.amazon.com/dp/B09SLRX7V7/?tag=sutkostudio-20" target="_blank" rel="sponsored noopener">
-      <div class="tags"><span>Wooden</span><span>About $57</span></div>
+      <div class="tags"><span class="deal">Cyber Monday deal</span><span>Wooden</span><span>About $57</span></div>
       <h3>Tiny Land 110-piece wooden train set</h3>
       <p>Classic train sets had the biggest jump of any toy on this year's search list. This wooden set is an Amazon's Choice pick, rated 4.7 stars.</p>
       <span class="go">See it on Amazon</span>
@@ -98,5 +100,6 @@
 <footer><div class="wrap">© 2026 Little World Supply<br>
   <a href="../about/">About</a> · <a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a>
 </div></footer>
+<script>if(Date.now()>Date.UTC(2026,11,1,8)){document.querySelectorAll(".deal,.deal-note").forEach(e=>e.remove())}</script>
 </body>
 </html>
